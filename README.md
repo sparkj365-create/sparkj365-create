@@ -35,6 +35,7 @@
 | **[qsim-quantum-simulator](https://github.com/sparkj365-create/qsim-quantum-simulator)** | `Quantum` • `AI / Math` | Algorithmic state-vector quantum computing simulator designed for evaluating quantum gates and probabilistic circuits. |
 | **[kde-digits-classifier](https://github.com/sparkj365-create/kde-digits-classifier)** | `Data Science` • `AI` | Machine learning digit recognition engine using non-parametric Kernel Density Estimation (KDE) for statistical classification. |
 | **[PyCppCrypt](https://github.com/sparkj365-create/PyCppCrypt)** | `System Dev` • `C++ / Py` | High-performance hybrid cryptography engine binding C++ execution speed with Python flexibility. |
+| [**dqn-cartpole**](https://github.com/sparkj365-create/dqn-cartpole) | `Reinforcement Learning` • `AI` | Deep Q-Learning agent with a from-scratch NumPy neural network, scoring 500/500 over 100 CartPole test episodes. |
 
 ---
 
